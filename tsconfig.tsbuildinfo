@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/router/index.ts","./src/services/cryptoservices.ts","./src/app.vue","./src/components/cryptocard.vue","./src/components/cryptostats.vue","./src/components/helloworld.vue","./src/views/homepage.vue"],"version":"6.0.3"}
